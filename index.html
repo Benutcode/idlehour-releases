@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IdleHour: a calm idle screen for Windows</title>
+  <meta name="description" content="IdleHour turns your PC into a calm, TV-style idle screen when you step away: a big clock, the weather, your apps and a gentle landscape. Free for personal use.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Made by `npm run website`: the version and download link are filled in from package.json. -->
+  <header class="hero">
+    <nav class="top">
+      <span class="brand"><img src="images/icon.png" alt="" width="28" height="28"> IdleHour</span>
+      <a href="terms.html">Terms of use</a>
+    </nav>
+    <div class="intro">
+      <h1>A calm idle screen for your Windows PC</h1>
+      <p class="lead">When you step away, IdleHour fills every monitor with a big clock, the weather, your favourite apps and a gentle landscape. Move the mouse and it's gone. Control it from your phone over Wi-Fi.</p>
+      <p class="actions">
+        <a class="button" href="https://github.com/Benutcode/idlehour-releases/releases/download/v1.2.0/IdleHour-Setup-1.2.0.exe" data-download>Download for Windows</a>
+        <span class="small">Version <span data-version>1.2.0</span> · Windows 10 and 11 · Free for personal use</span>
+      </p>
+    </div>
+    <img class="shot wide" src="images/screen-mountains.jpg" alt="The IdleHour screen: a big clock, the weather and five app tiles in front of night-time mountains" width="1600" height="900">
+  </header>
+
+  <main>
+    <section class="feature">
+      <div class="text">
+        <h2>Looks good on any monitor</h2>
+        <p>Mountains, a lake, the moon, a forest or a beach, in night, dusk, dawn, day or aurora colours, or following the time of day. Or a slideshow of your own photos. Each monitor can have its own.</p>
+      </div>
+      <img class="shot" src="images/screen-lake.jpg" alt="The lake scene in aurora colours" width="1600" height="900" loading="lazy">
+    </section>
+
+    <section class="feature flip">
+      <div class="text">
+        <h2>Just what you want to see</h2>
+        <p>Add countdowns, a quote of the day, world clocks, your calendar, what's playing and PC stats. Pick a layout per monitor, or keep it simple.</p>
+      </div>
+      <img class="shot" src="images/screen-dashboard.jpg" alt="A dashboard layout with weather forecast, countdown, world clocks and PC stats in a forest at dusk" width="1600" height="900" loading="lazy">
+    </section>
+
+    <section class="feature phones">
+      <div class="text">
+        <h2>Your phone is the remote</h2>
+        <p>Scan a code to pair your phone. Then move around the screen, open apps on the PC, play or pause music, leave a message ("Back in 10 min"), run a focus timer or keep a short to-do list. If you allow it, your phone can also dim, lock or sleep the PC, or work as a trackpad and keyboard.</p>
+        <p class="small">It works only on your home Wi-Fi. Nothing goes through the internet.</p>
+      </div>
+      <div class="pair">
+        <img class="shot phone" src="images/phone-remote.jpg" alt="The phone remote: arrow pad, select and back buttons, and app tiles" width="390" height="844" loading="lazy">
+        <img class="shot phone" src="images/phone-focus.jpg" alt="The focus timer on the phone remote" width="390" height="844" loading="lazy">
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="text">
+        <h2>Simple settings</h2>
+        <p>A short setup walks you through it the first time. After that, every option is in one window, with a live preview. Changes save by themselves.</p>
+      </div>
+      <img class="shot" src="images/settings-scenes.jpg" alt="The Settings window, Scene page, with a preview and five scenes to pick from" width="1180" height="820" loading="lazy">
+    </section>
+
+    <section class="install" id="install">
+      <h2>Installing</h2>
+      <ol>
+        <li>Click <b>Download for Windows</b> above and open the file when it's done.</li>
+        <li>Windows may say <b>"Windows protected your PC"</b>, because IdleHour is new and not signed by a big company. Click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>Agree to the terms. IdleHour installs for your Windows account only (no admin password needed) and opens a short setup.</li>
+        <li>It lives in the system tray, by the clock. Right-click its icon for Settings, Pause and Quit.</li>
+      </ol>
+      <p>New versions download by themselves and install while you're away.</p>
+    </section>
+
+    <section class="privacy">
+      <h2>Your privacy</h2>
+      <ul>
+        <li>No account, no ads, no tracking.</li>
+        <li>Your settings stay on your PC.</li>
+        <li>IdleHour goes online only for the weather (Open-Meteo, using the city you type in), app icons you choose, your calendar if you add one, and update checks.</li>
+        <li>The phone remote stays on your home network.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Bennett. Free for personal use; all rights reserved. <a href="terms.html">Terms of use</a></p>
+    <p class="small">Weather data by Open-Meteo.com (CC BY 4.0). Windows is a trademark of Microsoft; IdleHour isn't made by or connected to Microsoft or Apple.</p>
+  </footer>
+</body>
+</html>
